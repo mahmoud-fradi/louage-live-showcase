@@ -7,7 +7,9 @@ Shared taxis and minibuses leave as soon as they're full, so every traveller ask
 **Try the demo** (fictional data):
 [Traveller page](https://louage-live.vercel.app/s/demo) · [Arabic version](https://louage-live.vercel.app/s/demo?lang=ar) · [Station TV screen](https://louage-live.vercel.app/s/demo/tv) · [Printable QR poster](https://louage-live.vercel.app/s/demo/poster)
 
-<!-- SCREENSHOTS -->
+<p align="center">
+  <img src="screenshots/traveller-page.png" width="720" alt="The traveller page in French and in Arabic: free seats and price for each destination">
+</p>
 
 ## What it does
 
