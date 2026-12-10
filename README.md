@@ -39,7 +39,9 @@ I designed the product and built it step by step with Claude Code as my pair pro
 
 ## Status
 
-Version 1 is complete and ready for a pilot, but it isn't running at a real station yet. The source code is private; I'm happy to walk through it on a call.
+Version 1 is complete and ready for a pilot, but it isn't running at a real station yet.
+
+This repository is the project's public showcase. The app's source code is kept in a private repository; I'm happy to walk through it on a call.
 
 ---
 
